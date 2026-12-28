@@ -13,7 +13,7 @@ Site officiel de **Rafle Royale**, un roguelike de dames dans une fête foraine 
 |---|---|
 | `index.html` | page d'accueil (français et anglais) |
 | `politique_confidentialite.html` | politique de confidentialité, adresse déclarée dans la Play Console (ne pas renommer) |
-| `icone.png`, `banniere.jpg` | visuels du jeu |
-| `capture_fr_*.jpg`, `capture_en_*.jpg` | captures d'écran |
+| `images/icone.png`, `images/banniere.jpg` | visuels du jeu |
+| `images/capture_*.jpg` | captures d'écran |
 
 © 2026 Mecronos. Tous droits réservés.
